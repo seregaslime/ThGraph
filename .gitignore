@@ -1,0 +1,10 @@
+# Compiled binary
+ThGraph
+tempCodeRunnerFile
+tempCodeRunnerFile.cpp
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
